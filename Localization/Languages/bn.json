@@ -1,0 +1,270 @@
+{
+  "code": "bn",
+  "nativeName": "বাংলা",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam লবি"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "সার্ভার তালিকায় ফিরুন"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Steam লবি হোস্ট করুন, লবি খুঁজুন এবং বন্ধুদের আমন্ত্রণ জানান"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam লবি  •  হোস্ট: {0}  •  জগৎ: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Steam-এ {0} হিসেবে সাইন ইন করা আছে।"
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "লবি হোস্ট করুন"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "এই মেশিনে একটি সেশন চালান এবং তার জন্য একটি Steam লবি খুলুন। বন্ধুরা Steam-এর মাধ্যমে যোগ দেন, তাই পোর্ট ফরওয়ার্ডিংয়ের প্রয়োজন নেই।"
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "লবির নাম"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "কারা যোগ দিতে পারবেন"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "বন্ধুরা"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "যে কেউ"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "শুধু আমন্ত্রিতরা"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "সর্বোচ্চ খেলোয়াড়"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "জগৎ"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "বর্তমান জগৎ"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "লবি হোস্ট করুন"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "আপনার বন্ধুদের হোস্ট করা লবি এবং পাবলিক লবি।"
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "রিফ্রেশ"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "লবি খোঁজা হচ্ছে।"
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "কোনো লবি পাওয়া যায়নি"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "যোগ দিন"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "হোস্ট: {0}\nজগৎ: {1}\nখেলোয়াড়: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "সেট করা নেই"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "এই লবিতে Basis নেটওয়ার্ক সংস্করণ {0} চলছে, আপনার আছে {1}।"
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Steam ওভারলে দিয়ে আমন্ত্রণ জানান"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "বন্ধু"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "কোনো বন্ধু অনলাইনে নেই"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "আমন্ত্রণ জানান"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "{0}-কে আমন্ত্রণ পাঠানো হয়েছে।"
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "লবি ছাড়ুন"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "আপনি লবি ছেড়েছেন।"
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "{0}-এর লবি"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "জগৎটি যাচাই করা হচ্ছে।"
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "আপনার সেশন শুরু হচ্ছে।"
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Steam লবি খোলা হচ্ছে।"
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "আপনার Steam লবি খোলা আছে।"
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Steam লবিতে যোগ দেওয়া হচ্ছে।"
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "হোস্ট লবিটি বন্ধ করেছেন।"
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam পাওয়া যাচ্ছে না: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam চলছে, কিন্তু আপনি সাইন ইন করেননি।"
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam লবিটি তৈরি করতে পারেনি।"
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "ওই লবিতে যোগ দেওয়া যায়নি। সেটি পূর্ণ, বন্ধ বা শুধু আমন্ত্রিতদের জন্য হতে পারে।"
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "ওটি আপনার নিজের লবি।"
+    },
+    {
+      "key": "steam.error.version",
+      "value": "ওই লবিতে Basis নেটওয়ার্ক সংস্করণ {0} চলছে, আপনার আছে {1}।"
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "ওই লবির কোনো হোস্ট নেই।"
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "আপনার সেশন চলছে, কিন্তু Steam লবি খোলা যায়নি: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "আগে একটি ব্যবহারকারীর নাম লিখুন।"
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "একটি সংযোগ ইতিমধ্যে চলছে। সেটি শেষ হওয়া পর্যন্ত অপেক্ষা করে আবার চেষ্টা করুন।"
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Steam ওভারলে পাওয়া যাচ্ছে না। এর বদলে নিচের বন্ধু তালিকা ব্যবহার করুন।"
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam আমন্ত্রণটি পাঠায়নি।"
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Steam-এ কোনো সমস্যা হয়েছে।"
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "জগতের লিঙ্ক লিখুন।"
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "জগতের পাসওয়ার্ড লিখুন।"
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "জগতের ওই লিঙ্কটি বৈধ নয়।"
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "একটি http বা https লিঙ্ক ব্যবহার করুন। বন্ধুরা আপনার ডিস্ক থেকে জগৎ ডাউনলোড করতে পারবেন না।"
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "জগৎটি পড়া যায়নি। লিঙ্ক ও পাসওয়ার্ড যাচাই করুন।"
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "ওই ফাইলটি কোনো জগৎ নয়।"
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "হোস্ট করুন"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "বাতিল"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "আপনার বন্ধুদের হোস্ট করা লবি এবং পাবলিক লবি এখানে দেখা যাবে। শুরু করতে নিজে একটি হোস্ট করুন।"
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "ছাড়ুন"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "আমন্ত্রণ পাঠান"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "লবিতে আছেন: {0}"
+    }
+  ]
+}

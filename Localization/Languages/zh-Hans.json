@@ -1,0 +1,270 @@
+{
+  "code": "zh-Hans",
+  "nativeName": "简体中文",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam 大厅"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "返回服务器列表"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "创建 Steam 大厅、浏览大厅并邀请好友"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam 大厅  •  房主：{0}  •  世界：{1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "已以 {0} 的身份登录 Steam。"
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "创建大厅"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "在此电脑上运行会话，并为其开设 Steam 大厅。好友通过 Steam 加入，无需端口转发。"
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "大厅名称"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "谁可以加入"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "好友"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "任何人"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "仅限邀请"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "最大玩家数"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "世界"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "当前世界"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "创建大厅"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "好友创建的大厅以及公开大厅。"
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "刷新"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "正在搜索大厅。"
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "未找到大厅"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "加入"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "房主：{0}\n世界：{1}\n玩家：{2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "未设置"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "此大厅使用 Basis 网络版本 {0}，你的版本是 {1}。"
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "通过 Steam 叠加界面邀请"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "好友"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "没有在线好友"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "邀请"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "已向 {0} 发送邀请。"
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "离开大厅"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "你已离开大厅。"
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "{0} 的大厅"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "正在检查世界。"
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "正在启动你的会话。"
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "正在开设 Steam 大厅。"
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "你的 Steam 大厅已开放。"
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "正在加入 Steam 大厅。"
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "房主已关闭大厅。"
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam 不可用：{0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam 正在运行，但你尚未登录。"
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam 无法创建大厅。"
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "无法加入该大厅。它可能已满、已关闭或仅限邀请。"
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "这是你自己的大厅。"
+    },
+    {
+      "key": "steam.error.version",
+      "value": "该大厅使用 Basis 网络版本 {0}，你的版本是 {1}。"
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "该大厅没有房主。"
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "你的会话正在运行，但无法开设 Steam 大厅：{0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "请先输入用户名。"
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "已有连接正在进行。请等待其完成后重试。"
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Steam 叠加界面不可用。请改用下方的好友列表。"
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam 未能发送邀请。"
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Steam 出现问题。"
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "请输入世界的链接。"
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "请输入世界的密码。"
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "该世界链接无效。"
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "请使用 http 或 https 链接。好友无法从你的磁盘下载世界。"
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "无法读取该世界。请检查链接和密码。"
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "该文件不是世界。"
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "创建"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "取消"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "好友创建的大厅和公开大厅会显示在这里。创建一个大厅即可开始。"
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "离开"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "发送邀请"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "所在大厅：{0}"
+    }
+  ]
+}

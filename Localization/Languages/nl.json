@@ -1,0 +1,270 @@
+{
+  "code": "nl",
+  "nativeName": "Nederlands",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam-lobby's"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "Terug naar servers"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Host een Steam-lobby, blader door lobby's en nodig vrienden uit"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam-lobby  •  Host: {0}  •  Wereld: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Aangemeld bij Steam als {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "Een lobby hosten"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "Draai een sessie op deze machine en open er een Steam-lobby voor. Vrienden doen mee via Steam, dus port forwarding is niet nodig."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "Lobbynaam"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "Wie kan meedoen"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "Vrienden"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "Iedereen"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "Alleen op uitnodiging"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "Max. spelers"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "Wereld"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "Huidige wereld"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "Lobby hosten"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "Lobby's die je vrienden hosten en openbare lobby's."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "Vernieuwen"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "Lobby's zoeken."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "Geen lobby's gevonden"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "Meedoen"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "Host: {0}\nWereld: {1}\nSpelers: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "Niet ingesteld"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "Deze lobby gebruikt Basis-netwerkversie {0}; jij hebt {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Uitnodigen via de Steam-overlay"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "Vriend"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "Geen vrienden online"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "Uitnodigen"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "Uitnodiging verstuurd naar {0}."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "Lobby verlaten"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "Je hebt de lobby verlaten."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "Lobby van {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "De wereld wordt gecontroleerd."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "Je sessie wordt gestart."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "De Steam-lobby wordt geopend."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Je Steam-lobby is open."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Je gaat de Steam-lobby binnen."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "De host heeft de lobby gesloten."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam is niet beschikbaar: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam is actief, maar je bent niet aangemeld."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam kon de lobby niet maken."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "Je kon niet meedoen met die lobby. Misschien is de lobby vol, gesloten of alleen op uitnodiging toegankelijk."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "Dat is je eigen lobby."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "Die lobby gebruikt Basis-netwerkversie {0}; jij hebt {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "Die lobby heeft geen host."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "Je sessie draait, maar de Steam-lobby kon niet worden geopend: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "Voer eerst een gebruikersnaam in."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "Er wordt al verbinding gemaakt. Wacht tot dat klaar is en probeer het dan opnieuw."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "De Steam-overlay is niet beschikbaar. Gebruik in plaats daarvan de vriendenlijst hieronder."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam heeft de uitnodiging niet verstuurd."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Er is iets misgegaan met Steam."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "Voer de link van de wereld in."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "Voer het wachtwoord van de wereld in."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "Die wereldlink is niet geldig."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "Gebruik een http- of https-link. Vrienden kunnen geen wereld van jouw schijf downloaden."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "De wereld kon niet worden gelezen. Controleer de link en het wachtwoord."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "Dat bestand is geen wereld."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "Hosten"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "Annuleren"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "Hier verschijnen lobby's die je vrienden hosten en openbare lobby's. Host er zelf een om te beginnen."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "Verlaten"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "Uitnodiging versturen"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "In lobby: {0}"
+    }
+  ]
+}

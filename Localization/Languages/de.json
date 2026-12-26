@@ -1,0 +1,270 @@
+{
+  "code": "de",
+  "nativeName": "Deutsch",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam-Lobbys"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "Zurück zu den Servern"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Eine Steam-Lobby hosten, Lobbys durchsuchen und Freunde einladen"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam-Lobby  •  Host: {0}  •  Welt: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Bei Steam angemeldet als {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "Lobby hosten"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "Startet eine Sitzung auf diesem Rechner und öffnet dafür eine Steam-Lobby. Freunde treten über Steam bei, eine Portweiterleitung ist nicht nötig."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "Lobbyname"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "Wer beitreten kann"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "Freunde"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "Alle"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "Nur mit Einladung"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "Max. Spieler"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "Welt"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "Aktuelle Welt"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "Lobby hosten"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "Von deinen Freunden gehostete und öffentliche Lobbys."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "Aktualisieren"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "Lobbys werden gesucht."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "Keine Lobbys gefunden"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "Beitreten"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "Host: {0}\nWelt: {1}\nSpieler: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "Nicht festgelegt"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "Diese Lobby verwendet die Basis-Netzwerkversion {0}, du hast {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Über das Steam-Overlay einladen"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "Freund"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "Keine Freunde online"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "Einladen"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "Einladung an {0} gesendet."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "Lobby verlassen"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "Du hast die Lobby verlassen."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "Lobby von {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "Welt wird überprüft."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "Deine Sitzung wird gestartet."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Steam-Lobby wird geöffnet."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Deine Steam-Lobby ist offen."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Du trittst der Steam-Lobby bei."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "Der Host hat die Lobby geschlossen."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam ist nicht verfügbar: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam läuft, aber du bist nicht angemeldet."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam konnte die Lobby nicht erstellen."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "Du konntest dieser Lobby nicht beitreten. Sie ist möglicherweise voll, geschlossen oder nur mit Einladung zugänglich."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "Das ist deine eigene Lobby."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "Diese Lobby verwendet die Basis-Netzwerkversion {0}, du hast {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "Diese Lobby hat keinen Host."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "Deine Sitzung läuft, aber die Steam-Lobby konnte nicht geöffnet werden: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "Gib zuerst einen Benutzernamen ein."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "Es wird bereits eine Verbindung hergestellt. Warte, bis der Vorgang abgeschlossen ist, und versuche es dann erneut."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Das Steam-Overlay ist nicht verfügbar. Verwende stattdessen die Freundesliste unten."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam hat die Einladung nicht gesendet."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Bei Steam ist etwas schiefgelaufen."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "Gib den Link der Welt ein."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "Gib das Passwort der Welt ein."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "Dieser Welt-Link ist ungültig."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "Verwende einen http- oder https-Link. Freunde können keine Welt von deiner Festplatte herunterladen."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "Die Welt konnte nicht gelesen werden. Prüfe den Link und das Passwort."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "Diese Datei ist keine Welt."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "Hosten"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "Abbrechen"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "Hier erscheinen Lobbys, die deine Freunde hosten, und öffentliche Lobbys. Hoste selbst eine, um loszulegen."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "Verlassen"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "Einladung senden"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "In Lobby: {0}"
+    }
+  ]
+}
