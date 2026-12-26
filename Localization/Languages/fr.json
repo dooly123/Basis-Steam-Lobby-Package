@@ -1,0 +1,270 @@
+{
+  "code": "fr",
+  "nativeName": "Français",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Salons Steam"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "Retour aux serveurs"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Hébergez un salon Steam, parcourez les salons et invitez des amis"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Salon Steam  •  Hôte : {0}  •  Monde : {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Connecté à Steam en tant que {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "Héberger un salon"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "Lance une session sur cette machine et ouvre un salon Steam pour celle-ci. Vos amis la rejoignent via Steam, sans redirection de port."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "Nom du salon"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "Qui peut rejoindre"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "Amis"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "Tout le monde"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "Sur invitation"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "Joueurs max."
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "Monde"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "Monde actuel"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "Héberger le salon"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "Salons hébergés par vos amis et salons publics."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "Actualiser"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "Recherche de salons."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "Aucun salon trouvé"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "Rejoindre"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "Hôte : {0}\nMonde : {1}\nJoueurs : {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "Non défini"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "Ce salon utilise la version réseau {0} de Basis ; vous avez la {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Inviter avec l'overlay Steam"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "Ami"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "Aucun ami en ligne"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "Inviter"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "Invitation envoyée à {0}."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "Quitter le salon"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "Vous avez quitté le salon."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "Salon de {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "Vérification du monde."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "Démarrage de votre session."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Ouverture du salon Steam."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Votre salon Steam est ouvert."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Connexion au salon Steam."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "L'hôte a fermé le salon."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam n'est pas disponible : {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam est lancé, mais vous n'êtes pas connecté."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam n'a pas pu créer le salon."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "Impossible de rejoindre ce salon. Il est peut-être plein, fermé ou accessible uniquement sur invitation."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "C'est votre propre salon."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "Ce salon utilise la version réseau {0} de Basis ; vous avez la {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "Ce salon n'a pas d'hôte."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "Votre session est en cours, mais le salon Steam n'a pas pu être ouvert : {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "Saisissez d'abord un nom d'utilisateur."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "Une connexion est déjà en cours. Attendez qu'elle se termine, puis réessayez."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "L'overlay Steam n'est pas disponible. Utilisez plutôt la liste d'amis ci-dessous."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam n'a pas envoyé l'invitation."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Un problème est survenu avec Steam."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "Saisissez le lien du monde."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "Saisissez le mot de passe du monde."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "Ce lien de monde n'est pas valide."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "Utilisez un lien http ou https. Vos amis ne peuvent pas télécharger un monde depuis votre disque."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "Impossible de lire le monde. Vérifiez le lien et le mot de passe."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "Ce fichier n'est pas un monde."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "Héberger"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "Annuler"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "Les salons hébergés par vos amis et les salons publics s'affichent ici. Hébergez-en un pour commencer."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "Quitter"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "Envoyer l'invitation"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "Dans le salon : {0}"
+    }
+  ]
+}

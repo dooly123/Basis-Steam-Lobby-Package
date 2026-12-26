@@ -1,0 +1,270 @@
+{
+  "code": "ru",
+  "nativeName": "Русский",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Лобби Steam"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "Назад к серверам"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Создавайте лобби Steam, просматривайте доступные лобби и приглашайте друзей"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Лобби Steam  •  Хост: {0}  •  Мир: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Вы вошли в Steam как {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "Создать лобби"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "Запустить сеанс на этом компьютере и открыть для него лобби Steam. Друзья подключаются через Steam, поэтому пробрасывать порты не нужно."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "Название лобби"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "Кто может войти"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "Друзья"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "Все"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "Только по приглашению"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "Макс. игроков"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "Мир"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "Текущий мир"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "Создать лобби"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "Лобби ваших друзей и публичные лобби."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "Обновить"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "Поиск лобби."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "Лобби не найдены"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "Войти"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "Хост: {0}\nМир: {1}\nИгроки: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "Не задан"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "Это лобби использует сетевую версию Basis {0}, а у вас {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Пригласить через оверлей Steam"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "Друг"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "Нет друзей в сети"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "Пригласить"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "Приглашение отправлено: {0}."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "Покинуть лобби"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "Вы покинули лобби."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "Лобби игрока {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "Проверка мира."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "Запуск вашего сеанса."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Открытие лобби Steam."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Ваше лобби Steam открыто."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Вход в лобби Steam."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "Хост закрыл лобби."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam недоступен: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam запущен, но вы не вошли в аккаунт."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam не удалось создать лобби."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "Не удалось войти в это лобби. Возможно, оно заполнено, закрыто или доступно только по приглашению."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "Это ваше собственное лобби."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "Это лобби использует сетевую версию Basis {0}, а у вас {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "У этого лобби нет хоста."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "Ваш сеанс запущен, но открыть лобби Steam не удалось: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "Сначала введите имя пользователя."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "Подключение уже выполняется. Дождитесь его завершения и попробуйте снова."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Оверлей Steam недоступен. Используйте список друзей ниже."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam не отправил приглашение."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Произошла ошибка Steam."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "Введите ссылку на мир."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "Введите пароль мира."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "Недействительная ссылка на мир."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "Используйте ссылку http или https. Друзья не могут загрузить мир с вашего диска."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "Не удалось прочитать мир. Проверьте ссылку и пароль."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "Этот файл не является миром."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "Создать"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "Отмена"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "Здесь появляются лобби ваших друзей и публичные лобби. Чтобы начать, создайте своё."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "Покинуть"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "Отправить приглашение"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "В лобби: {0}"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "code": "pt",
+  "nativeName": "Português",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Salas do Steam"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "Voltar aos servidores"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Crie uma sala do Steam, explore salas e convide amigos"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Sala do Steam  •  Anfitrião: {0}  •  Mundo: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Conectado ao Steam como {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "Criar uma sala"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "Hospeda uma sessão neste computador e abre uma sala do Steam para ela. Seus amigos entram pelo Steam, então não é preciso abrir portas."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "Nome da sala"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "Quem pode entrar"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "Amigos"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "Qualquer pessoa"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "Somente convidados"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "Máximo de jogadores"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "Mundo"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "Mundo atual"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "Criar sala"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "Salas criadas pelos seus amigos e salas públicas."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "Atualizar"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "Procurando salas."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "Nenhuma sala encontrada"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "Entrar"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "Anfitrião: {0}\nMundo: {1}\nJogadores: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "Não definido"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "Esta sala usa a versão de rede {0} do Basis; você tem a {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Convidar pelo painel do Steam"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "Amigo"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "Nenhum amigo online"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "Convidar"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "Convite enviado para {0}."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "Sair da sala"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "Você saiu da sala."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "Sala de {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "Verificando o mundo."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "Iniciando sua sessão."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Abrindo a sala do Steam."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Sua sala do Steam está aberta."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Entrando na sala do Steam."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "O anfitrião fechou a sala."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "O Steam não está disponível: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "O Steam está aberto, mas você não iniciou sessão."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "O Steam não conseguiu criar a sala."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "Não foi possível entrar nessa sala. Ela pode estar cheia, fechada ou ser somente para convidados."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "Essa é a sua própria sala."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "Essa sala usa a versão de rede {0} do Basis; você tem a {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "Essa sala não tem anfitrião."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "Sua sessão está em andamento, mas não foi possível abrir a sala do Steam: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "Digite um nome de usuário primeiro."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "Já há uma conexão em andamento. Espere terminar e tente de novo."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "O painel do Steam não está disponível. Use a lista de amigos abaixo."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "O Steam não enviou o convite."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Algo deu errado com o Steam."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "Digite o link do mundo."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "Digite a senha do mundo."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "Esse link de mundo não é válido."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "Use um link http ou https. Seus amigos não podem baixar um mundo do seu disco."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "Não foi possível ler o mundo. Verifique o link e a senha."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "Esse arquivo não é um mundo."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "Criar"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "Cancelar"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "As salas criadas pelos seus amigos e as salas públicas aparecem aqui. Crie uma para começar."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "Sair"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "Enviar convite"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "Na sala: {0}"
+    }
+  ]
+}

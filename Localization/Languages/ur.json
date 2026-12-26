@@ -1,0 +1,270 @@
+{
+  "code": "ur",
+  "nativeName": "اردو",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam لابیاں"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "سرورز پر واپس"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Steam لابی ہوسٹ کریں، لابیاں براؤز کریں اور دوستوں کو مدعو کریں"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam لابی  •  ہوسٹ: {0}  •  دنیا: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Steam میں {0} کے طور پر سائن ان ہیں۔"
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "لابی ہوسٹ کریں"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "اس مشین پر سیشن چلائیں اور اس کے لیے Steam لابی کھولیں۔ دوست Steam کے ذریعے شامل ہوتے ہیں، اس لیے پورٹ فارورڈنگ کی ضرورت نہیں۔"
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "لابی کا نام"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "کون شامل ہو سکتا ہے"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "دوست"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "کوئی بھی"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "صرف دعوت پر"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "زیادہ سے زیادہ کھلاڑی"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "دنیا"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "موجودہ دنیا"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "لابی ہوسٹ کریں"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "آپ کے دوستوں کی ہوسٹ کردہ لابیاں اور عوامی لابیاں۔"
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "ریفریش کریں"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "لابیاں تلاش کی جا رہی ہیں۔"
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "کوئی لابی نہیں ملی"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "شامل ہوں"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "ہوسٹ: {0}\nدنیا: {1}\nکھلاڑی: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "سیٹ نہیں ہے"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "یہ لابی Basis نیٹ ورک ورژن {0} پر چلتی ہے؛ آپ کے پاس {1} ہے۔"
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Steam اوورلے سے مدعو کریں"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "دوست"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "کوئی دوست آن لائن نہیں"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "مدعو کریں"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "{0} کو دعوت بھیج دی گئی۔"
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "لابی چھوڑیں"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "آپ نے لابی چھوڑ دی۔"
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "{0} کی لابی"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "دنیا کی جانچ ہو رہی ہے۔"
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "آپ کا سیشن شروع ہو رہا ہے۔"
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Steam لابی کھل رہی ہے۔"
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "آپ کی Steam لابی کھلی ہے۔"
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Steam لابی میں شامل ہو رہے ہیں۔"
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "ہوسٹ نے لابی بند کر دی۔"
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam دستیاب نہیں ہے: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam چل رہا ہے لیکن آپ سائن ان نہیں ہیں۔"
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam لابی نہیں بنا سکا۔"
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "اس لابی میں شامل نہیں ہو سکے۔ ہو سکتا ہے وہ بھری ہوئی، بند یا صرف دعوت والی ہو۔"
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "وہ آپ کی اپنی لابی ہے۔"
+    },
+    {
+      "key": "steam.error.version",
+      "value": "وہ لابی Basis نیٹ ورک ورژن {0} پر چلتی ہے؛ آپ کے پاس {1} ہے۔"
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "اس لابی کا کوئی ہوسٹ نہیں ہے۔"
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "آپ کا سیشن چل رہا ہے، لیکن Steam لابی نہیں کھل سکی: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "پہلے صارف نام درج کریں۔"
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "ایک کنکشن پہلے سے جاری ہے۔ اس کے مکمل ہونے کا انتظار کریں، پھر دوبارہ کوشش کریں۔"
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Steam اوورلے دستیاب نہیں ہے۔ اس کی بجائے نیچے دی گئی دوستوں کی فہرست استعمال کریں۔"
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam نے دعوت نہیں بھیجی۔"
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Steam میں کچھ گڑبڑ ہو گئی۔"
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "دنیا کا لنک درج کریں۔"
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "دنیا کا پاس ورڈ درج کریں۔"
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "دنیا کا یہ لنک درست نہیں ہے۔"
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "http یا https لنک استعمال کریں۔ دوست آپ کی ڈسک سے دنیا ڈاؤن لوڈ نہیں کر سکتے۔"
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "دنیا کو پڑھا نہیں جا سکا۔ لنک اور پاس ورڈ چیک کریں۔"
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "وہ فائل دنیا نہیں ہے۔"
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "ہوسٹ کریں"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "منسوخ کریں"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "آپ کے دوستوں کی ہوسٹ کردہ لابیاں اور عوامی لابیاں یہاں نظر آتی ہیں۔ شروع کرنے کے لیے اپنی لابی ہوسٹ کریں۔"
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "چھوڑیں"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "دعوت بھیجیں"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "لابی میں: {0}"
+    }
+  ]
+}

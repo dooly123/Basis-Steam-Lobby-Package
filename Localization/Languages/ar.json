@@ -1,0 +1,270 @@
+{
+  "code": "ar",
+  "nativeName": "العربية",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "ردهات Steam"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "العودة إلى الخوادم"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "استضف ردهة Steam وتصفّح الردهات وادعُ أصدقاءك"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "ردهة Steam  •  المضيف: {0}  •  العالم: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "تم تسجيل الدخول إلى Steam باسم {0}."
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "استضافة ردهة"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "شغّل جلسة على هذا الجهاز وافتح لها ردهة Steam. ينضم الأصدقاء عبر Steam، فلا حاجة إلى إعادة توجيه المنافذ."
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "اسم الردهة"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "من يمكنه الانضمام"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "الأصدقاء"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "أي شخص"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "بدعوة فقط"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "أقصى عدد من اللاعبين"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "العالم"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "العالم الحالي"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "استضافة الردهة"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "الردهات التي يستضيفها أصدقاؤك، والردهات العامة."
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "تحديث"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "جارٍ البحث عن ردهات."
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "لم يُعثر على ردهات"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "انضمام"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "المضيف: {0}\nالعالم: {1}\nاللاعبون: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "غير محدد"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "تعمل هذه الردهة بإصدار شبكة Basis {0}، ولديك الإصدار {1}."
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "الدعوة عبر واجهة Steam المتراكبة"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "صديق"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "لا يوجد أصدقاء متصلون"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "دعوة"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "أُرسلت الدعوة إلى {0}."
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "مغادرة الردهة"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "لقد غادرت الردهة."
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "ردهة {0}"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "جارٍ التحقق من العالم."
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "جارٍ بدء جلستك."
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "جارٍ فتح ردهة Steam."
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "ردهة Steam الخاصة بك مفتوحة."
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "جارٍ الانضمام إلى ردهة Steam."
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "أغلق المضيف الردهة."
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam غير متاح: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam قيد التشغيل لكنك لم تسجّل الدخول."
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "تعذّر على Steam إنشاء الردهة."
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "تعذّر الانضمام إلى تلك الردهة. قد تكون ممتلئة أو مغلقة أو بدعوة فقط."
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "هذه ردهتك أنت."
+    },
+    {
+      "key": "steam.error.version",
+      "value": "تعمل تلك الردهة بإصدار شبكة Basis {0}، ولديك الإصدار {1}."
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "لا يوجد مضيف لتلك الردهة."
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "جلستك قيد التشغيل، لكن تعذّر فتح ردهة Steam: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "أدخل اسم مستخدم أولًا."
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "هناك اتصال قيد التنفيذ بالفعل. انتظر حتى ينتهي، ثم حاول مرة أخرى."
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "واجهة Steam المتراكبة غير متاحة. استخدم قائمة الأصدقاء أدناه بدلًا منها."
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "لم يرسل Steam الدعوة."
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "حدث خطأ ما في Steam."
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "أدخل رابط العالم."
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "أدخل كلمة مرور العالم."
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "رابط العالم هذا غير صالح."
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "استخدم رابط http أو https. لا يمكن للأصدقاء تنزيل عالم من القرص لديك."
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "تعذّرت قراءة العالم. تحقق من الرابط وكلمة المرور."
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "هذا الملف ليس عالمًا."
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "استضافة"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "إلغاء"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "تظهر هنا الردهات التي يستضيفها أصدقاؤك والردهات العامة. استضف ردهة للبدء."
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "مغادرة"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "إرسال دعوة"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "في الردهة: {0}"
+    }
+  ]
+}

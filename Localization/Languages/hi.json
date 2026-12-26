@@ -1,0 +1,270 @@
+{
+  "code": "hi",
+  "nativeName": "हिन्दी",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam लॉबी"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "सर्वरों पर वापस"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Steam लॉबी होस्ट करें, लॉबी ब्राउज़ करें और दोस्तों को आमंत्रित करें"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam लॉबी  •  होस्ट: {0}  •  वर्ल्ड: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Steam में {0} के रूप में साइन इन हैं।"
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "लॉबी होस्ट करें"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "इस मशीन पर सेशन चलाएँ और उसके लिए Steam लॉबी खोलें। दोस्त Steam के ज़रिए जुड़ते हैं, इसलिए पोर्ट फ़ॉरवर्डिंग की ज़रूरत नहीं है।"
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "लॉबी का नाम"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "कौन जुड़ सकता है"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "दोस्त"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "कोई भी"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "केवल आमंत्रण से"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "अधिकतम खिलाड़ी"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "वर्ल्ड"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "मौजूदा वर्ल्ड"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "लॉबी होस्ट करें"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "आपके दोस्तों की होस्ट की गई लॉबी और सार्वजनिक लॉबी।"
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "रीफ़्रेश करें"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "लॉबी खोजी जा रही हैं।"
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "कोई लॉबी नहीं मिली"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "जुड़ें"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "होस्ट: {0}\nवर्ल्ड: {1}\nखिलाड़ी: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "सेट नहीं है"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "यह लॉबी Basis नेटवर्क वर्ज़न {0} पर चलती है; आपके पास {1} है।"
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Steam ओवरले से आमंत्रित करें"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "दोस्त"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "कोई दोस्त ऑनलाइन नहीं है"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "आमंत्रित करें"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "{0} को आमंत्रण भेजा गया।"
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "लॉबी छोड़ें"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "आपने लॉबी छोड़ दी।"
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "{0} की लॉबी"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "वर्ल्ड की जाँच हो रही है।"
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "आपका सेशन शुरू हो रहा है।"
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Steam लॉबी खुल रही है।"
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "आपकी Steam लॉबी खुली है।"
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Steam लॉबी से जुड़ रहे हैं।"
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "होस्ट ने लॉबी बंद कर दी।"
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam उपलब्ध नहीं है: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam चल रहा है, लेकिन आप साइन इन नहीं हैं।"
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam लॉबी नहीं बना सका।"
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "उस लॉबी से नहीं जुड़ सके। हो सकता है वह भरी हो, बंद हो या केवल आमंत्रण वाली हो।"
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "वह आपकी अपनी लॉबी है।"
+    },
+    {
+      "key": "steam.error.version",
+      "value": "वह लॉबी Basis नेटवर्क वर्ज़न {0} पर चलती है; आपके पास {1} है।"
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "उस लॉबी का कोई होस्ट नहीं है।"
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "आपका सेशन चल रहा है, लेकिन Steam लॉबी नहीं खुल सकी: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "पहले उपयोगकर्ता नाम दर्ज करें।"
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "एक कनेक्शन पहले से चल रहा है। उसके पूरा होने का इंतज़ार करें, फिर दोबारा कोशिश करें।"
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Steam ओवरले उपलब्ध नहीं है। इसकी जगह नीचे दी गई दोस्तों की सूची का उपयोग करें।"
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam ने आमंत्रण नहीं भेजा।"
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Steam में कुछ गड़बड़ हो गई।"
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "वर्ल्ड का लिंक दर्ज करें।"
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "वर्ल्ड का पासवर्ड दर्ज करें।"
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "वर्ल्ड का यह लिंक मान्य नहीं है।"
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "http या https लिंक का उपयोग करें। दोस्त आपकी डिस्क से वर्ल्ड डाउनलोड नहीं कर सकते।"
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "वर्ल्ड को पढ़ा नहीं जा सका। लिंक और पासवर्ड जाँचें।"
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "वह फ़ाइल वर्ल्ड नहीं है।"
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "होस्ट करें"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "रद्द करें"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "आपके दोस्तों की होस्ट की गई लॉबी और सार्वजनिक लॉबी यहाँ दिखती हैं। शुरू करने के लिए अपनी लॉबी होस्ट करें।"
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "छोड़ें"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "आमंत्रण भेजें"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "लॉबी में: {0}"
+    }
+  ]
+}

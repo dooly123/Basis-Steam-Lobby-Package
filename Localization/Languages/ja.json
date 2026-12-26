@@ -1,0 +1,270 @@
+{
+  "code": "ja",
+  "nativeName": "日本語",
+  "entries": [
+    {
+      "key": "steam.lobbies.title",
+      "value": "Steam ロビー"
+    },
+    {
+      "key": "steam.lobbies.back",
+      "value": "サーバー一覧に戻る"
+    },
+    {
+      "key": "steam.lobbies.source",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.servers.tooltip",
+      "value": "Steam ロビーのホスト、ロビーの検索、フレンドの招待ができます"
+    },
+    {
+      "key": "steam.lobbies.servers.address",
+      "value": "Steam ロビー  •  ホスト: {0}  •  ワールド: {1}"
+    },
+    {
+      "key": "steam.lobbies.status.title",
+      "value": "Steam"
+    },
+    {
+      "key": "steam.lobbies.status.ready",
+      "value": "Steam に {0} としてサインインしています。"
+    },
+    {
+      "key": "steam.lobbies.host.title",
+      "value": "ロビーをホスト"
+    },
+    {
+      "key": "steam.lobbies.host.description",
+      "value": "この端末でセッションを実行し、そのための Steam ロビーを開きます。フレンドは Steam 経由で参加するため、ポート開放は不要です。"
+    },
+    {
+      "key": "steam.lobbies.host.name",
+      "value": "ロビー名"
+    },
+    {
+      "key": "steam.lobbies.host.visibility",
+      "value": "参加できる人"
+    },
+    {
+      "key": "steam.lobbies.visibility.friendsOnly",
+      "value": "フレンド"
+    },
+    {
+      "key": "steam.lobbies.visibility.public",
+      "value": "誰でも"
+    },
+    {
+      "key": "steam.lobbies.visibility.private",
+      "value": "招待のみ"
+    },
+    {
+      "key": "steam.lobbies.host.members",
+      "value": "最大プレイヤー数"
+    },
+    {
+      "key": "steam.lobbies.host.world",
+      "value": "ワールド"
+    },
+    {
+      "key": "steam.lobbies.host.world.none",
+      "value": "現在のワールド"
+    },
+    {
+      "key": "steam.lobbies.host.button",
+      "value": "ロビーをホスト"
+    },
+    {
+      "key": "steam.lobbies.browse.description",
+      "value": "フレンドがホストしているロビーと公開ロビーです。"
+    },
+    {
+      "key": "steam.lobbies.browse.refresh",
+      "value": "更新"
+    },
+    {
+      "key": "steam.lobbies.browse.searching",
+      "value": "ロビーを検索しています。"
+    },
+    {
+      "key": "steam.lobbies.browse.empty",
+      "value": "ロビーが見つかりません"
+    },
+    {
+      "key": "steam.lobbies.browse.entry",
+      "value": "{0} ({1}/{2})"
+    },
+    {
+      "key": "steam.lobbies.browse.join",
+      "value": "参加"
+    },
+    {
+      "key": "steam.lobbies.details",
+      "value": "ホスト: {0}\nワールド: {1}\nプレイヤー: {2}/{3}"
+    },
+    {
+      "key": "steam.lobbies.details.noWorld",
+      "value": "未設定"
+    },
+    {
+      "key": "steam.lobbies.details.incompatible",
+      "value": "このロビーの Basis ネットワークバージョンは {0} ですが、お使いのバージョンは {1} です。"
+    },
+    {
+      "key": "steam.lobbies.session.overlay",
+      "value": "Steam オーバーレイで招待"
+    },
+    {
+      "key": "steam.lobbies.session.friend",
+      "value": "フレンド"
+    },
+    {
+      "key": "steam.lobbies.session.noFriends",
+      "value": "オンラインのフレンドはいません"
+    },
+    {
+      "key": "steam.lobbies.session.invite",
+      "value": "招待"
+    },
+    {
+      "key": "steam.lobbies.session.invited",
+      "value": "{0} さんに招待を送りました。"
+    },
+    {
+      "key": "steam.lobbies.session.leave",
+      "value": "ロビーを退出"
+    },
+    {
+      "key": "steam.lobbies.session.left",
+      "value": "ロビーから退出しました。"
+    },
+    {
+      "key": "steam.lobby.defaultName",
+      "value": "{0} さんのロビー"
+    },
+    {
+      "key": "steam.status.checkingWorld",
+      "value": "ワールドを確認しています。"
+    },
+    {
+      "key": "steam.status.startingHost",
+      "value": "セッションを開始しています。"
+    },
+    {
+      "key": "steam.status.publishing",
+      "value": "Steam ロビーを開いています。"
+    },
+    {
+      "key": "steam.status.ready",
+      "value": "Steam ロビーが開きました。"
+    },
+    {
+      "key": "steam.status.joining",
+      "value": "Steam ロビーに参加しています。"
+    },
+    {
+      "key": "steam.status.hostLeft",
+      "value": "ホストがロビーを閉じました。"
+    },
+    {
+      "key": "steam.error.unavailable",
+      "value": "Steam を利用できません: {0}"
+    },
+    {
+      "key": "steam.error.loggedOut",
+      "value": "Steam は起動していますが、サインインしていません。"
+    },
+    {
+      "key": "steam.error.createFailed",
+      "value": "Steam でロビーを作成できませんでした。"
+    },
+    {
+      "key": "steam.error.joinFailed",
+      "value": "そのロビーに参加できませんでした。満員か、閉じられたか、招待制の可能性があります。"
+    },
+    {
+      "key": "steam.error.ownLobby",
+      "value": "それは自分のロビーです。"
+    },
+    {
+      "key": "steam.error.version",
+      "value": "そのロビーの Basis ネットワークバージョンは {0} ですが、お使いのバージョンは {1} です。"
+    },
+    {
+      "key": "steam.error.noHost",
+      "value": "そのロビーにはホストがいません。"
+    },
+    {
+      "key": "steam.error.publishFailed",
+      "value": "セッションは実行中ですが、Steam ロビーを開けませんでした: {0}"
+    },
+    {
+      "key": "steam.error.username",
+      "value": "先にユーザー名を入力してください。"
+    },
+    {
+      "key": "steam.error.busy",
+      "value": "すでに接続処理中です。完了してからもう一度お試しください。"
+    },
+    {
+      "key": "steam.error.overlay",
+      "value": "Steam オーバーレイを利用できません。代わりに下のフレンドリストを使ってください。"
+    },
+    {
+      "key": "steam.error.invite",
+      "value": "Steam から招待を送信できませんでした。"
+    },
+    {
+      "key": "steam.error.generic",
+      "value": "Steam で問題が発生しました。"
+    },
+    {
+      "key": "steam.world.error.emptyUrl",
+      "value": "ワールドのリンクを入力してください。"
+    },
+    {
+      "key": "steam.world.error.emptyPassword",
+      "value": "ワールドのパスワードを入力してください。"
+    },
+    {
+      "key": "steam.world.error.invalidUrl",
+      "value": "そのワールドのリンクは無効です。"
+    },
+    {
+      "key": "steam.world.error.notRemote",
+      "value": "http または https のリンクを使ってください。フレンドはあなたのディスクからワールドをダウンロードできません。"
+    },
+    {
+      "key": "steam.world.error.unreadable",
+      "value": "ワールドを読み込めませんでした。リンクとパスワードを確認してください。"
+    },
+    {
+      "key": "steam.world.error.notWorld",
+      "value": "そのファイルはワールドではありません。"
+    },
+    {
+      "key": "steam.lobbies.host.short",
+      "value": "ホスト"
+    },
+    {
+      "key": "steam.lobbies.host.cancel",
+      "value": "キャンセル"
+    },
+    {
+      "key": "steam.lobbies.browse.emptyHint",
+      "value": "フレンドがホストしているロビーと公開ロビーがここに表示されます。まずは自分でホストしてみましょう。"
+    },
+    {
+      "key": "steam.lobbies.session.leaveShort",
+      "value": "退出"
+    },
+    {
+      "key": "steam.lobbies.session.sendInvite",
+      "value": "招待を送る"
+    },
+    {
+      "key": "steam.lobbies.session.titleNamed",
+      "value": "参加中のロビー: {0}"
+    }
+  ]
+}
