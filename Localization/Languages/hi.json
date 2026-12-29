@@ -3,28 +3,12 @@
   "nativeName": "हिन्दी",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam लॉबी"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "सर्वरों पर वापस"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Steam लॉबी होस्ट करें, लॉबी ब्राउज़ करें और दोस्तों को आमंत्रित करें"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam लॉबी  •  होस्ट: {0}  •  वर्ल्ड: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "आपके दोस्तों की होस्ट की गई लॉबी और सार्वजनिक लॉबी।"
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "रीफ़्रेश करें"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "लॉबी खोजी जा रही हैं।"
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "कोई लॉबी नहीं मिली"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "जुड़ें"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "लॉबी छोड़ें"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "आपने लॉबी छोड़ दी।"
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "लॉबी में: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam अभी शुरू नहीं हुआ है। शुरू करने के लिए «रिफ़्रेश करें» दबाएँ।" },
+    { "key": "steam.source.unavailable", "value": "Steam नहीं चल रहा है। Steam शुरू करें, फिर «रिफ़्रेश करें» दबाएँ।" }
   ]
 }

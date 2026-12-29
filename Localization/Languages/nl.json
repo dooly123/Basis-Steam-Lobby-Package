@@ -3,28 +3,12 @@
   "nativeName": "Nederlands",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam-lobby's"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Terug naar servers"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Host een Steam-lobby, blader door lobby's en nodig vrienden uit"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam-lobby  •  Host: {0}  •  Wereld: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Lobby's die je vrienden hosten en openbare lobby's."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Vernieuwen"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Lobby's zoeken."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "Geen lobby's gevonden"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Meedoen"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Lobby verlaten"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "Je hebt de lobby verlaten."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "In lobby: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam is nog niet gestart. Druk op Vernieuwen om het te starten." },
+    { "key": "steam.source.unavailable", "value": "Steam draait niet. Start Steam en druk dan op Vernieuwen." }
   ]
 }

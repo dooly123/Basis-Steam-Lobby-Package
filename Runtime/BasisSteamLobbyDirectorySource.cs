@@ -14,7 +14,7 @@ using UnityEngine;
 namespace Basis.Network.Steam
 {
     [AutoStaticsCleanup]
-    public sealed partial class BasisSteamLobbyDirectorySource : IServerDirectorySource
+    public sealed partial class BasisSteamLobbyDirectorySource : IServerDirectorySourceView
     {
         public const string Id = "steamlobby";
         public const string EntryIdPrefix = "steamlobby:";
@@ -23,11 +23,47 @@ namespace Basis.Network.Steam
         public static BasisSteamLobbyDirectorySource Instance;
         private readonly List<ServerDirectoryEntry> entries = new List<ServerDirectoryEntry>();
         private long searchedTicks;
-        private bool searching, searched;
+        private bool searching, searched, tried;
+        private string sessionStatus = string.Empty;
         public string SourceId => Id;
         public string DisplayName => BasisLocalization.Get("steam.lobbies.source");
         public bool SupportsAdd => false;
         public event Action SourceChanged;
+        public event Action ViewChanged;
+        public string IconAddress => AddressableAssets.Sprites.People;
+        public string Tooltip => BasisLocalization.Get("steam.lobbies.browse.description");
+        public string StatusTitle => BasisSteamLobbyService.Current == null ? string.Empty : BasisLocalization.Get("steam.lobbies.session.titleNamed", NameOf(BasisSteamLobbyService.Current));
+        public string StatusText
+        {
+            get
+            {
+                if (BasisSteamSession.Busy)
+                {
+                    return sessionStatus;
+                }
+                if (BasisSteamLobbyService.Current != null)
+                {
+                    return Describe(BasisSteamLobbyService.Current);
+                }
+                if (NotReadyText != null)
+                {
+                    return string.Empty;
+                }
+                return BasisLocalization.Get("steam.lobbies.status.ready", SteamClient.Name);
+            }
+        }
+        public string EmptyText => NotReadyText ?? BasisLocalization.Get(searching ? "steam.lobbies.browse.searching" : "steam.lobbies.browse.emptyHint");
+        private string NotReadyText
+        {
+            get
+            {
+                if (!SteamClient.IsValid)
+                {
+                    return BasisLocalization.Get(tried ? "steam.source.unavailable" : "steam.source.notStarted");
+                }
+                return SteamClient.IsLoggedOn ? null : BasisLocalization.Get("steam.error.loggedOut");
+            }
+        }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterAssembliesLoaded)]
         private static void Boot()
         {
@@ -39,6 +75,96 @@ namespace Basis.Network.Steam
             BasisServerDirectoryRegistry.Register(Instance);
             BasisSteamClient.Initialized -= OnSteamInitialized;
             BasisSteamClient.Initialized += OnSteamInitialized;
+            BasisSteamLobbyService.LobbyChanged -= OnLobbyChanged;
+            BasisSteamLobbyService.LobbyChanged += OnLobbyChanged;
+            BasisSteamSession.StatusChanged -= OnSessionStatus;
+            BasisSteamSession.StatusChanged += OnSessionStatus;
+        }
+        private static void OnLobbyChanged(BasisSteamLobbyState state)
+        {
+            Instance?.RaiseViewChanged();
+        }
+        private static void OnSessionStatus(string message)
+        {
+            if (Instance != null)
+            {
+                Instance.sessionStatus = message ?? string.Empty;
+                Instance.RaiseViewChanged();
+            }
+        }
+        private void RaiseViewChanged()
+        {
+            try
+            {
+                ViewChanged?.Invoke();
+            }
+            catch (Exception ex)
+            {
+                BasisDebug.LogError($"Steam lobby ViewChanged handler threw: {ex.Message}", BasisDebug.LogTag.Networking);
+            }
+        }
+        /// <summary>Steam starts here and not before, so whoever never asks for the lobbies is never shown as playing.</summary>
+        public void Opened()
+        {
+            tried = true;
+            if (BasisSteamLobbyService.EnsureReady() && (!searched || Stopwatch.GetTimestamp() - searchedTicks > StaleAfterTicks))
+            {
+                Search();
+            }
+            RaiseViewChanged();
+        }
+        public void GetActions(List<ServerSourceAction> actions)
+        {
+            if (BasisSteamLobbyService.Current == null)
+            {
+                actions.Add(new ServerSourceAction
+                {
+                    Id = "host",
+                    Title = BasisLocalization.Get("steam.lobbies.host.short"),
+                    Tooltip = BasisLocalization.Get("steam.lobbies.host.description"),
+                    IconAddress = AddressableAssets.Sprites.Add,
+                    Enabled = SteamReady() && !BasisSteamSession.Busy,
+                    DisabledReason = NotReadyText ?? StatusText,
+                    Run = panel => _ = HostAsync(panel),
+                });
+                return;
+            }
+            actions.Add(new ServerSourceAction
+            {
+                Id = "invite",
+                Title = BasisLocalization.Get("steam.lobbies.session.invite"),
+                Tooltip = BasisLocalization.Get("steam.lobbies.session.sendInvite"),
+                IconAddress = AddressableAssets.Sprites.People,
+                Run = panel => _ = SteamInviteDialog.ShowAsync(panel),
+            });
+            actions.Add(new ServerSourceAction
+            {
+                Id = "leave",
+                Title = BasisLocalization.Get("steam.lobbies.session.leaveShort"),
+                Tooltip = BasisLocalization.Get("steam.lobbies.session.leave"),
+                IconAddress = AddressableAssets.Sprites.Exit,
+                ExactClick = true,
+                Always = true,
+                Enabled = !BasisSteamSession.Busy,
+                DisabledReason = StatusText,
+                Run = panel => _ = LeaveAsync(),
+            });
+        }
+        private async Task HostAsync(BasisMenuPanel panel)
+        {
+            BasisSteamHostRequest request = await SteamHostDialog.ShowAsync(panel);
+            if (request == null)
+            {
+                return;
+            }
+            await BasisSteamSession.HostAsync(request, null);
+            RaiseViewChanged();
+        }
+        private async Task LeaveAsync()
+        {
+            await BasisSteamSession.LeaveAsync();
+            RaiseViewChanged();
+            Search();
         }
         private static void OnSteamInitialized()
         {
@@ -79,6 +205,7 @@ namespace Basis.Network.Steam
         {
             searching = true;
             searchedTicks = Stopwatch.GetTimestamp();
+            RaiseViewChanged();
             List<BasisSteamLobbyState> found;
             try
             {
@@ -87,12 +214,11 @@ namespace Basis.Network.Steam
             catch (Exception ex)
             {
                 BasisDebug.LogWarning($"Steam lobby search for the server list failed: {ex.Message}", BasisDebug.LogTag.Networking);
+                searching = false;
+                RaiseViewChanged();
                 return;
             }
-            finally
-            {
-                searching = false;
-            }
+            searching = false;
             if (Instance != this)
             {
                 return;
@@ -119,6 +245,15 @@ namespace Basis.Network.Steam
                 BasisDebug.LogError($"Steam lobby SourceChanged handler threw: {ex.Message}", BasisDebug.LogTag.Networking);
             }
         }
+        private static string NameOf(BasisSteamLobbyState lobby)
+        {
+            return string.IsNullOrWhiteSpace(lobby.LobbyName) ? BasisLocalization.Get("steam.lobby.defaultName", lobby.HostName) : lobby.LobbyName;
+        }
+        private static string Describe(BasisSteamLobbyState lobby)
+        {
+            string world = string.IsNullOrWhiteSpace(lobby.WorldName) ? BasisLocalization.Get("steam.lobbies.details.noWorld") : lobby.WorldName;
+            return BasisLocalization.Get("steam.lobbies.details", lobby.HostName, world, lobby.MemberCount, lobby.MaxMembers);
+        }
         private static ServerDirectoryEntry BuildEntry(BasisSteamLobbyState lobby)
         {
             string host = lobby.HostSteamId.ToString(CultureInfo.InvariantCulture);
@@ -128,16 +263,17 @@ namespace Basis.Network.Steam
             target.Set(ConnectionTarget.Keys.Port, port);
             string world = string.IsNullOrWhiteSpace(lobby.WorldName) ? BasisLocalization.Get("steam.lobbies.details.noWorld") : lobby.WorldName;
             string label = BasisLocalization.Get("steam.lobbies.servers.address", lobby.HostName, world);
-            if (!lobby.IsCompatible)
+            string blocked = lobby.IsCompatible ? null : BasisLocalization.Get("steam.lobbies.details.incompatible", lobby.Version, BasisNetworkVersion.ServerVersion);
+            if (blocked != null)
             {
-                label += "\n" + BasisLocalization.Get("steam.lobbies.details.incompatible", lobby.Version, BasisNetworkVersion.ServerVersion);
+                label += "\n" + blocked;
             }
             ulong lobbyId = lobby.LobbyId;
             return new ServerDirectoryEntry
             {
                 Id = EntryIdPrefix + lobbyId.ToString(CultureInfo.InvariantCulture),
                 SourceId = Id,
-                DisplayName = string.IsNullOrWhiteSpace(lobby.LobbyName) ? BasisLocalization.Get("steam.lobby.defaultName", lobby.HostName) : lobby.LobbyName,
+                DisplayName = NameOf(lobby),
                 Description = label,
                 AddressLabel = label,
                 HasPassword = false,
@@ -146,6 +282,10 @@ namespace Basis.Network.Steam
                 CanEdit = false,
                 CanRemove = false,
                 CanAutoConnect = false,
+                Players = lobby.MemberCount,
+                MaxPlayers = lobby.MaxMembers,
+                Listed = true,
+                BlockedReason = blocked,
                 Join = userName => BasisSteamSession.JoinAsync(lobbyId, userName),
             };
         }

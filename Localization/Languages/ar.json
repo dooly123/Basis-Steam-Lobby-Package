@@ -3,28 +3,12 @@
   "nativeName": "العربية",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "ردهات Steam"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "العودة إلى الخوادم"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "استضف ردهة Steam وتصفّح الردهات وادعُ أصدقاءك"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "ردهة Steam  •  المضيف: {0}  •  العالم: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "الردهات التي يستضيفها أصدقاؤك، والردهات العامة."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "تحديث"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "جارٍ البحث عن ردهات."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "لم يُعثر على ردهات"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "انضمام"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "مغادرة الردهة"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "لقد غادرت الردهة."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "في الردهة: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "لم يبدأ Steam بعد. اضغط على تحديث لتشغيله." },
+    { "key": "steam.source.unavailable", "value": "Steam لا يعمل. شغّل Steam ثم اضغط على تحديث." }
   ]
 }

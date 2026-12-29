@@ -3,28 +3,12 @@
   "nativeName": "简体中文",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam 大厅"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "返回服务器列表"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "创建 Steam 大厅、浏览大厅并邀请好友"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam 大厅  •  房主：{0}  •  世界：{1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "好友创建的大厅以及公开大厅。"
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "刷新"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "正在搜索大厅。"
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "未找到大厅"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "加入"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "离开大厅"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "你已离开大厅。"
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "所在大厅：{0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam 尚未启动。按“刷新”即可启动。" },
+    { "key": "steam.source.unavailable", "value": "Steam 未运行。请启动 Steam，然后按“刷新”。" }
   ]
 }

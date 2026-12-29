@@ -3,28 +3,12 @@
   "nativeName": "Русский",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Лобби Steam"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Назад к серверам"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Создавайте лобби Steam, просматривайте доступные лобби и приглашайте друзей"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Лобби Steam  •  Хост: {0}  •  Мир: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Лобби ваших друзей и публичные лобби."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Обновить"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Поиск лобби."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "Лобби не найдены"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Войти"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Покинуть лобби"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "Вы покинули лобби."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "В лобби: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam ещё не запущен. Нажмите «Обновить», чтобы запустить его." },
+    { "key": "steam.source.unavailable", "value": "Steam не запущен. Запустите Steam и нажмите «Обновить»." }
   ]
 }

@@ -3,28 +3,12 @@
   "nativeName": "Italiano",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Lobby di Steam"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Torna ai server"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Ospita una lobby di Steam, sfoglia le lobby e invita gli amici"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Lobby di Steam  •  Host: {0}  •  Mondo: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Lobby ospitate dai tuoi amici e lobby pubbliche."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Aggiorna"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Ricerca di lobby in corso."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "Nessuna lobby trovata"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Entra"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Esci dalla lobby"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "Sei uscito dalla lobby."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "Nella lobby: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam non è ancora avviato. Premi Aggiorna per avviarlo." },
+    { "key": "steam.source.unavailable", "value": "Steam non è in esecuzione. Avvia Steam, poi premi Aggiorna." }
   ]
 }

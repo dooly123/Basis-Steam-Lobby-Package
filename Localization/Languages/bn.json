@@ -3,28 +3,12 @@
   "nativeName": "বাংলা",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam লবি"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "সার্ভার তালিকায় ফিরুন"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Steam লবি হোস্ট করুন, লবি খুঁজুন এবং বন্ধুদের আমন্ত্রণ জানান"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam লবি  •  হোস্ট: {0}  •  জগৎ: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "আপনার বন্ধুদের হোস্ট করা লবি এবং পাবলিক লবি।"
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "রিফ্রেশ"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "লবি খোঁজা হচ্ছে।"
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "কোনো লবি পাওয়া যায়নি"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "যোগ দিন"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "লবি ছাড়ুন"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "আপনি লবি ছেড়েছেন।"
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "লবিতে আছেন: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam এখনও চালু হয়নি। চালু করতে রিফ্রেশ চাপুন।" },
+    { "key": "steam.source.unavailable", "value": "Steam চলছে না। Steam চালু করুন, তারপর রিফ্রেশ চাপুন।" }
   ]
 }

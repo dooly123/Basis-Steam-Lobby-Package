@@ -1,6 +1,6 @@
 # Basis Steam Lobby
 
-Steam lobbies for Basis. Install it and the main menu gets a **Steam Lobbies** panel: host a session
+Steam lobbies for Basis. Install it and the Servers panel lists lobbies and gets a **Steam** button: host a session
 and open a Steam lobby for it, browse lobbies from friends (and public ones), invite friends, and
 join over the Steam relay with no port forwarding.
 
@@ -13,8 +13,8 @@ removing them removes Steam completely.
 
 | Folder | What it is |
 |---|---|
-| `Runtime/` | assembly `BasisSteamLobby`: Steam lobbies, the host/join session logic, world checks and the Steam Lobbies panel (`UI/`) |
-| `Localization/Languages/` | the panel's strings; Basis registers a package's language files automatically |
+| `Runtime/` | assembly `BasisSteamLobby`: Steam lobbies, the host/join session logic, world checks, what the Servers panel shows (`BasisSteamLobbyDirectorySource`) and its dialogs (`UI/`) |
+| `Localization/Languages/` | its strings; Basis registers a package's language files automatically |
 
 ## Installing
 
@@ -67,7 +67,7 @@ reconnects over Steam. Lobby membership does not survive the restart, so once it
 package rejoins the host's lobby when the host is a Steam friend. A relaunching host restarts as a
 plain LiteNetLib host on the same port; its Steam lobby does not come back.
 
-Steam starts the first time the Steam Lobbies panel is opened (or when Steam launched the game), so
+Steam starts the first time the Steam button is pressed (or when Steam launched the game), so
 players who never use it never appear in Steam as playing Basis Labs (app 3157090, the App ID both
 Steam packages use by default).
 
@@ -75,8 +75,8 @@ Steam packages use by default).
 
 Steam networking needs two Steam accounts on two machines (or two Steam clients):
 
-1. Host: open Steam Lobbies, pick who can join, optionally paste a world link and password, Host.
-2. Second account: Refresh, select the lobby, Join; or accept an invite sent from the host's panel.
+1. Host: open Servers, Steam, Host; pick a world and who can join, then Host lobby.
+2. Second account: Servers, Steam, Refresh, Connect on the lobby; or accept an invite sent from the host's panel.
 3. Check avatars, voice, props and the world appear on both sides; leave and host again in the same
    run (the second lobby must not show the first world); quit the host and check the joiner gets
    the "server closed" message and leaves the lobby.

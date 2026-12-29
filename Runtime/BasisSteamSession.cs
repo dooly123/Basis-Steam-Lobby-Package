@@ -218,7 +218,8 @@ namespace Basis.Network.Steam
                 };
                 BasisMainMenu.Close();
                 BasisCursorManagement.OnReset();
-                await BasisConnectionService.ConnectAsync(entry, userName, false, state.Version == BasisNetworkVersion.LegacyLoginVersion);
+                BasisNetworkVersion.TryGetFallback(state.Version, out ushort protocolVersion);
+                await BasisConnectionService.ConnectAsync(entry, userName, false, protocolVersion);
                 return true;
             }
             finally

@@ -3,28 +3,12 @@
   "nativeName": "日本語",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam ロビー"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "サーバー一覧に戻る"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Steam ロビーのホスト、ロビーの検索、フレンドの招待ができます"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam ロビー  •  ホスト: {0}  •  ワールド: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "フレンドがホストしているロビーと公開ロビーです。"
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "更新"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "ロビーを検索しています。"
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "ロビーが見つかりません"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "参加"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "ロビーを退出"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "ロビーから退出しました。"
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "参加中のロビー: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam はまだ起動していません。「更新」を押すと起動します。" },
+    { "key": "steam.source.unavailable", "value": "Steam が起動していません。Steam を起動してから「更新」を押してください。" }
   ]
 }

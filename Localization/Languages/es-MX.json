@@ -3,28 +3,12 @@
   "nativeName": "Español (México)",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Salas de Steam"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Volver a los servidores"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Crea una sala de Steam, explora salas e invita a amigos"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Sala de Steam  •  Anfitrión: {0}  •  Mundo: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Salas creadas por tus amigos y salas públicas."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Actualizar"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Buscando salas."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "No se encontraron salas"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Unirse"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Salir de la sala"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "Saliste de la sala."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "En la sala: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam aún no se ha iniciado. Presiona Actualizar para iniciarlo." },
+    { "key": "steam.source.unavailable", "value": "Steam no se está ejecutando. Inicia Steam y presiona Actualizar." }
   ]
 }

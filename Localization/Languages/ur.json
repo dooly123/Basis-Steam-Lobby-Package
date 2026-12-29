@@ -3,28 +3,12 @@
   "nativeName": "اردو",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam لابیاں"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "سرورز پر واپس"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Steam لابی ہوسٹ کریں، لابیاں براؤز کریں اور دوستوں کو مدعو کریں"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam لابی  •  ہوسٹ: {0}  •  دنیا: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "آپ کے دوستوں کی ہوسٹ کردہ لابیاں اور عوامی لابیاں۔"
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "ریفریش کریں"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "لابیاں تلاش کی جا رہی ہیں۔"
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "کوئی لابی نہیں ملی"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "شامل ہوں"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "لابی چھوڑیں"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "آپ نے لابی چھوڑ دی۔"
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "لابی میں: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam ابھی شروع نہیں ہوا۔ شروع کرنے کے لیے «تازہ کریں» دبائیں۔" },
+    { "key": "steam.source.unavailable", "value": "Steam نہیں چل رہا۔ Steam شروع کریں، پھر «تازہ کریں» دبائیں۔" }
   ]
 }

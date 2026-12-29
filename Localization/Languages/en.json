@@ -3,28 +3,12 @@
   "nativeName": "English",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Steam Lobbies"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Back to servers"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Host a Steam lobby, browse lobbies and invite friends"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Steam lobby  •  Host: {0}  •  World: {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Lobbies hosted by your friends, and public lobbies."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Refresh"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Searching for lobbies."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "No lobbies found"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Join"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Leave lobby"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "You left the lobby."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "In lobby: {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam is not started yet. Press Refresh to start it." },
+    { "key": "steam.source.unavailable", "value": "Steam is not running. Start Steam, then press Refresh." }
   ]
 }

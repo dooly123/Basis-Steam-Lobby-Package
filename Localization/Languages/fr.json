@@ -3,28 +3,12 @@
   "nativeName": "Français",
   "entries": [
     {
-      "key": "steam.lobbies.title",
-      "value": "Salons Steam"
-    },
-    {
-      "key": "steam.lobbies.back",
-      "value": "Retour aux serveurs"
-    },
-    {
       "key": "steam.lobbies.source",
       "value": "Steam"
     },
     {
-      "key": "steam.lobbies.servers.tooltip",
-      "value": "Hébergez un salon Steam, parcourez les salons et invitez des amis"
-    },
-    {
       "key": "steam.lobbies.servers.address",
       "value": "Salon Steam  •  Hôte : {0}  •  Monde : {1}"
-    },
-    {
-      "key": "steam.lobbies.status.title",
-      "value": "Steam"
     },
     {
       "key": "steam.lobbies.status.ready",
@@ -79,24 +63,8 @@
       "value": "Salons hébergés par vos amis et salons publics."
     },
     {
-      "key": "steam.lobbies.browse.refresh",
-      "value": "Actualiser"
-    },
-    {
       "key": "steam.lobbies.browse.searching",
       "value": "Recherche de salons."
-    },
-    {
-      "key": "steam.lobbies.browse.empty",
-      "value": "Aucun salon trouvé"
-    },
-    {
-      "key": "steam.lobbies.browse.entry",
-      "value": "{0} ({1}/{2})"
-    },
-    {
-      "key": "steam.lobbies.browse.join",
-      "value": "Rejoindre"
     },
     {
       "key": "steam.lobbies.details",
@@ -133,10 +101,6 @@
     {
       "key": "steam.lobbies.session.leave",
       "value": "Quitter le salon"
-    },
-    {
-      "key": "steam.lobbies.session.left",
-      "value": "Vous avez quitté le salon."
     },
     {
       "key": "steam.lobby.defaultName",
@@ -265,6 +229,8 @@
     {
       "key": "steam.lobbies.session.titleNamed",
       "value": "Dans le salon : {0}"
-    }
+    },
+    { "key": "steam.source.notStarted", "value": "Steam n'est pas encore lancé. Appuie sur Actualiser pour le lancer." },
+    { "key": "steam.source.unavailable", "value": "Steam n'est pas lancé. Lance Steam, puis appuie sur Actualiser." }
   ]
 }

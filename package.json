@@ -1,19 +1,22 @@
 {
   "name": "com.basis.steamlobby",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "displayName": "Basis Steam Lobby",
-  "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds a Steam Lobbies menu panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
+  "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds Steam lobbies to the Servers panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
   "author": {
     "name": "BasisVR",
     "url": "https://github.com/BasisVR"
   },
   "license": "MIT",
+  "basis": {
+    "from": "2026-12-29"
+  },
   "vpmDependencies": {
     "com.basis.common": "0.0.1",
     "com.basis.sdk": "0.0.1",
     "com.basis.framework": "0.0.1",
     "com.basis.server": "1.0.0",
-    "com.basis.provider.servers": "0.0.1",
+    "com.basis.provider.servers": "0.0.5",
     "com.basis.transport.litenetlib": "1.0.0",
     "com.basis.transport.steam": "0.1.0"
   }
