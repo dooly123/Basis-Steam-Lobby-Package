@@ -114,6 +114,7 @@ namespace Basis.Network.Steam
             overlayButton = HotbarButton(actions, AddressableAssets.Sprites.Link, BasisLocalization.Get("steam.lobbies.session.invite"), BasisLocalization.Get("steam.lobbies.session.overlay"));
             overlayButton.OnClicked += OpenOverlay;
             leaveButton = HotbarButton(actions, AddressableAssets.Sprites.Exit, BasisLocalization.Get("steam.lobbies.session.leaveShort"), BasisLocalization.Get("steam.lobbies.session.leave"));
+            Basis.Scripts.UI.BasisExactClick.Mark(leaveButton);
             leaveButton.OnClicked += () => _ = LeaveAsync();
             statusGroup = PanelElementDescriptor.CreateNew(PanelElementDescriptor.ElementStyles.Group, container);
             statusGroup.SetTitle(BasisLocalization.Get("steam.lobbies.status.title"));
@@ -123,6 +124,7 @@ namespace Basis.Network.Steam
             friendDropdown = PanelDropdown.CreateNewEntry(sessionContent);
             friendDropdown.Descriptor.SetTitle(BasisLocalization.Get("steam.lobbies.session.friend"));
             inviteButton = PanelButton.CreateNew(sessionContent);
+            Basis.Scripts.UI.BasisExactClick.Mark(inviteButton);
             inviteButton.Descriptor.SetTitle(BasisLocalization.Get("steam.lobbies.session.sendInvite"));
             inviteButton.OnClicked += InviteSelectedFriend;
             listContainer = container;
